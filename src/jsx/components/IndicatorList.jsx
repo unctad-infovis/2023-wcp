@@ -1,4 +1,4 @@
-import useIsVisible from './../helpers/UseIsVisible.js';
+import useIsVisible from '@unctad-infovis/general-tools/helpers/UseIsVisible.js';
 
 function IndicatorList({ text, value }) {
   const [setNode, isVisible] = useIsVisible(0.3);
