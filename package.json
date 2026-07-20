@@ -30,7 +30,7 @@
     "vite": "^8.0.10"
   },
   "dependencies": {
-    "@unctad-infovis/general-tools": "^1.0.0",
+    "@unctad-infovis/general-tools": "^1.2.0",
     "react-markdown": "^10.1.0"
   },
   "allowScripts": {
