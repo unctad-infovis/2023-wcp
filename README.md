@@ -58,7 +58,7 @@ Contact Teemo Tebest.
 This is a Vite + React project.
 
 * `npm install`
-* `npm start`
+* `npm run start`
 
 Project should start at: http://localhost:8080
 
@@ -101,7 +101,7 @@ The following packages are used in this project by default.
 
 ### Project specific
 
-* **react-markdown** - renders the markdown-formatted links in topic description text
+* **react-markdown** — renders the markdown-formatted links in topic description text
 
 ### Build & Dev Server
 
